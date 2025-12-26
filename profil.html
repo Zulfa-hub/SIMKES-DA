@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Profil Admin - SIMSKES DA</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#A8D8FF;
+    padding:30px;
+}
+
+/* CONTAINER */
+.container{
+    max-width:900px;
+    margin:auto;
+}
+
+/* HEADER */
+.header{
+    background:#ffffff;
+    border-radius:16px;
+    padding:20px;
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-bottom:20px;
+}
+
+.back{
+    text-decoration:none;
+    font-size:18px;
+    color:#000;
+}
+
+.header h1{
+    font-size:20px;
+    font-weight:600;
+}
+
+/* PROFILE CARD */
+.profile-card{
+    background:#ffffff;
+    border-radius:16px;
+    padding:25px;
+    display:grid;
+    grid-template-columns:180px 1fr;
+    gap:25px;
+}
+
+/* PHOTO */
+.photo{
+    background:#D9D9D9;
+    border-radius:16px;
+    height:180px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:14px;
+}
+
+/* INFO */
+.info h2{
+    font-size:18px;
+    margin-bottom:10px;
+}
+
+.info-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:12px;
+    font-size:14px;
+}
+
+.label{
+    font-weight:600;
+}
+
+/* ACTION */
+.action{
+    margin-top:20px;
+}
+
+.action button{
+    background:#A8D8FF;
+    border:none;
+    padding:10px 16px;
+    border-radius:10px;
+    font-weight:600;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+    <div class="header">
+        <a href="dashboard.html" class="back">←</a>
+        <h1>Profil Admin</h1>
+    </div>
+
+    <!-- PROFILE -->
+    <div class="profile-card">
+
+        <!-- FOTO -->
+        <div class="photo">
+            Foto Admin
+        </div>
+
+        <!-- INFO -->
+        <div class="info">
+            <h2>Admin SIMSKES DA</h2>
+
+            <div class="info-grid">
+                <div><span class="label">Nama Lengkap:</span> Ahmad Fauzi</div>
+                <div><span class="label">Username:</span> admin_puskesmas</div>
+                <div><span class="label">Email:</span> admin@simskesda.id</div>
+                <div><span class="label">No. Telepon:</span> 081234567890</div>
+                <div><span class="label">Jabatan:</span> Staff Administrasi</div>
+                <div><span class="label">Unit Kerja:</span> Puskesmas Kecamatan</div>
+                <div><span class="label">Hak Akses:</span> Admin</div>
+                <div><span class="label">Terakhir Login:</span> 26-12-2025 09.15</div>
+            </div>
+
+            <div class="action">
+                <button>Edit Profil</button>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

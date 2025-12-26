@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Login - SIMSKES DA</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&family=Inter:wght@400&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background-color: #A8D8FF;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .login-wrapper {
+            width: 420px;
+            background-color: #ffffff;
+            border-radius: 16px;
+            padding: 30px 25px;
+        }
+
+        .logo {
+            display: block;
+            margin: 0 auto 10px;
+            width: 90px;
+        }
+
+        .title {
+            text-align: center;
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 25px;
+        }
+
+        .input-box {
+            background-color: #D9D9D9;
+            border-radius: 10px;
+            padding: 14px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+
+        .input-box input {
+            border: none;
+            background: transparent;
+            width: 100%;
+            outline: none;
+            font-family: 'Inter', sans-serif;
+            font-size: 16px;
+            color: #6B6B6B;
+        }
+
+        .divider {
+            border-top: 1px solid #000;
+            margin: 20px 0 15px;
+        }
+
+        .status {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 14px;
+        }
+
+        .status-label {
+            font-weight: 600;
+        }
+
+        .dot {
+            width: 14px;
+            height: 14px;
+            background-color: #00D26A;
+            border-radius: 50%;
+        }
+
+        .online {
+            font-weight: 500;
+        }
+
+        .buttons {
+            margin-top: 25px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .btn {
+            background-color: #A8D8FF;
+            border: none;
+            border-radius: 10px;
+            padding: 12px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="login-wrapper">
+        <img src="img/logo.png" class="logo" alt="Logo">
+
+        <div class="title">Login</div>
+
+        <div class="input-box">
+            <input type="text" placeholder="Username">
+        </div>
+
+        <div class="input-box">
+            <input type="password" placeholder="Password">
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="status">
+            <span class="status-label">Status Koneksi:</span>
+            <span class="dot"></span>
+            <span class="online">Online</span>
+        </div>
+
+        <div class="buttons">
+            <!-- HANYA INI YANG DITAMBAHKAN -->
+            <button class="btn" onclick="window.location.href='dashboard.html'">Login</button>
+
+            <button class="btn">Sync Data</button>
+        </div>
+    </div>
+
+</body>
+</html>
+
+

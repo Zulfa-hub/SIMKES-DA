@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Pasien - SIMSKES DA</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#A8D8FF;
+    padding:30px;
+}
+
+/* CONTAINER */
+.container{
+    max-width:1000px;
+    margin:auto;
+}
+
+/* HEADER */
+.header{
+    background:#ffffff;
+    border-radius:16px;
+    padding:20px;
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-bottom:20px;
+}
+
+.back{
+    text-decoration:none;
+    font-size:18px;
+    color:#000;
+}
+
+.header h1{
+    font-size:20px;
+    font-weight:600;
+}
+
+/* PATIENT CARD */
+.patient-card{
+    background:#ffffff;
+    border-radius:16px;
+    padding:20px;
+    margin-bottom:15px;
+}
+
+/* TOP INFO */
+.patient-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:10px;
+}
+
+.patient-name{
+    font-size:16px;
+    font-weight:600;
+}
+
+.poli{
+    background:#D9D9D9;
+    padding:6px 12px;
+    border-radius:8px;
+    font-size:13px;
+}
+
+/* DETAIL GRID */
+.detail{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:10px;
+    font-size:14px;
+}
+
+.label{
+    font-weight:600;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+    <div class="header">
+        <a href="dashboard.html" class="back">←</a>
+        <h1>Pasien Terbaru</h1>
+    </div>
+
+    <!-- PASIEN 1 -->
+    <div class="patient-card">
+        <div class="patient-top">
+            <div class="patient-name">Ani Sulastri</div>
+            <div class="poli">Poli Umum</div>
+        </div>
+        <div class="detail">
+            <div><span class="label">NIK:</span> 3274012300010001</div>
+            <div><span class="label">BPJS:</span> Aktif</div>
+            <div><span class="label">Usia:</span> 32 Tahun</div>
+            <div><span class="label">Jenis Kelamin:</span> Perempuan</div>
+            <div><span class="label">Keluhan:</span> Demam & sakit kepala</div>
+            <div><span class="label">Waktu Daftar:</span> 08.15 WIB</div>
+        </div>
+    </div>
+
+    <!-- PASIEN 2 -->
+    <div class="patient-card">
+        <div class="patient-top">
+            <div class="patient-name">Iwan Setiawan</div>
+            <div class="poli">Poli Gigi</div>
+        </div>
+        <div class="detail">
+            <div><span class="label">NIK:</span> 3274012300010002</div>
+            <div><span class="label">BPJS:</span> Aktif</div>
+            <div><span class="label">Usia:</span> 41 Tahun</div>
+            <div><span class="label">Jenis Kelamin:</span> Laki-laki</div>
+            <div><span class="label">Keluhan:</span> Nyeri gigi</div>
+            <div><span class="label">Waktu Daftar:</span> 09.05 WIB</div>
+        </div>
+    </div>
+
+    <!-- PASIEN 3 -->
+    <div class="patient-card">
+        <div class="patient-top">
+            <div class="patient-name">Rina Lestari</div>
+            <div class="poli">Poli KIA</div>
+        </div>
+        <div class="detail">
+            <div><span class="label">NIK:</span> 3274012300010003</div>
+            <div><span class="label">BPJS:</span> Aktif</div>
+            <div><span class="label">Usia:</span> 27 Tahun</div>
+            <div><span class="label">Jenis Kelamin:</span> Perempuan</div>
+            <div><span class="label">Keluhan:</span> Kontrol kehamilan</div>
+            <div><span class="label">Waktu Daftar:</span> 10.20 WIB</div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

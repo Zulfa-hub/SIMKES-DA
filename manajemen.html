@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Manajemen - SIMSKES DA</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#A8D8FF;
+    padding:30px;
+}
+
+/* CONTAINER */
+.container{
+    max-width:1100px;
+    margin:auto;
+}
+
+/* HEADER */
+.header{
+    background:#ffffff;
+    border-radius:16px;
+    padding:20px;
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-bottom:20px;
+}
+
+.back{
+    text-decoration:none;
+    font-size:18px;
+    color:#000;
+}
+
+.header h1{
+    font-size:20px;
+    font-weight:600;
+}
+
+/* SEARCH + ADD */
+.top-action{
+    background:#ffffff;
+    border-radius:16px;
+    padding:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+.search-box{
+    background:#D9D9D9;
+    padding:10px 14px;
+    border-radius:10px;
+    width:300px;
+}
+
+.search-box input{
+    border:none;
+    background:transparent;
+    outline:none;
+    width:100%;
+}
+
+.add-btn{
+    background:#A8D8FF;
+    border:none;
+    padding:10px 16px;
+    border-radius:10px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+/* TABLE */
+.table-wrapper{
+    background:#ffffff;
+    border-radius:16px;
+    padding:20px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    font-size:14px;
+}
+
+th, td{
+    padding:12px;
+    text-align:left;
+}
+
+th{
+    background:#D9D9D9;
+    font-weight:600;
+}
+
+tr:not(:last-child){
+    border-bottom:1px solid #D9D9D9;
+}
+
+.status{
+    padding:6px 10px;
+    border-radius:8px;
+    background:#D9D9D9;
+    font-size:12px;
+    display:inline-block;
+}
+
+.action-btn{
+    background:#A8D8FF;
+    border:none;
+    padding:6px 10px;
+    border-radius:8px;
+    font-size:12px;
+    cursor:pointer;
+    margin-right:5px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+    <div class="header">
+        <a href="dashboard.html" class="back">←</a>
+        <h1>Manajemen Pasien</h1>
+    </div>
+
+    <!-- SEARCH & ADD -->
+    <div class="top-action">
+        <div class="search-box">
+            <input type="text" placeholder="Cari pasien (NIK / Nama)">
+        </div>
+        <button class="add-btn">+ Tambah Pasien</button>
+    </div>
+
+    <!-- TABLE DATA PASIEN -->
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr>
+                    <th>No</th>
+                    <th>NIK</th>
+                    <th>Nama Pasien</th>
+                    <th>Jenis Kelamin</th>
+                    <th>Usia</th>
+                    <th>Poli</th>
+                    <th>Status</th>
+                    <th>Aksi</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>3274012300010001</td>
+                    <td>Ani Sulastri</td>
+                    <td>Perempuan</td>
+                    <td>32</td>
+                    <td>Poli Umum</td>
+                    <td><span class="status">Rawat Jalan</span></td>
+                    <td>
+                        <button class="action-btn">Detail</button>
+                        <button class="action-btn">Edit</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td>3274012300010002</td>
+                    <td>Iwan Setiawan</td>
+                    <td>Laki-laki</td>
+                    <td>41</td>
+                    <td>Poli Gigi</td>
+                    <td><span class="status">Menunggu</span></td>
+                    <td>
+                        <button class="action-btn">Detail</button>
+                        <button class="action-btn">Edit</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>3</td>
+                    <td>3274012300010003</td>
+                    <td>Rina Lestari</td>
+                    <td>Perempuan</td>
+                    <td>27</td>
+                    <td>Poli KIA</td>
+                    <td><span class="status">Selesai</span></td>
+                    <td>
+                        <button class="action-btn">Detail</button>
+                        <button class="action-btn">Edit</button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</div>
+
+</body>
+</html>

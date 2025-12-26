@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Notifikasi - SIMSKES DA</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#A8D8FF;
+    padding:30px;
+}
+
+/* CONTAINER */
+.container{
+    max-width:900px;
+    margin:auto;
+}
+
+/* HEADER */
+.header{
+    background:#ffffff;
+    border-radius:16px;
+    padding:20px;
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-bottom:20px;
+}
+
+.back{
+    text-decoration:none;
+    font-size:18px;
+    color:#000;
+}
+
+.header h1{
+    font-size:20px;
+    font-weight:600;
+}
+
+/* NOTIF CARD */
+.notif-card{
+    background:#ffffff;
+    border-radius:16px;
+    padding:20px;
+    margin-bottom:15px;
+    display:flex;
+    gap:15px;
+    align-items:flex-start;
+}
+
+/* ICON */
+.icon{
+    width:45px;
+    height:45px;
+    background:#D9D9D9;
+    border-radius:10px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:20px;
+}
+
+/* CONTENT */
+.notif-content h3{
+    font-size:15px;
+    font-weight:600;
+    margin-bottom:5px;
+}
+
+.notif-content p{
+    font-size:14px;
+    line-height:1.6;
+}
+
+.time{
+    font-size:12px;
+    margin-top:5px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+    <div class="header">
+        <a href="dashboard.html" class="back">←</a>
+        <h1>Notifikasi</h1>
+    </div>
+
+    <!-- NOTIFIKASI 1 -->
+    <div class="notif-card">
+        <div class="icon">🔔</div>
+        <div class="notif-content">
+            <h3>Rapat Evaluasi Internal</h3>
+            <p>
+                Terdapat rapat evaluasi pelayanan Puskesmas hari ini pukul
+                13.00 WIB di ruang rapat utama.
+            </p>
+            <div class="time">Hari ini • 08.30 WIB</div>
+        </div>
+    </div>
+
+    <!-- NOTIFIKASI 2 -->
+    <div class="notif-card">
+        <div class="icon">⚠️</div>
+        <div class="notif-content">
+            <h3>Stok Obat Menipis</h3>
+            <p>
+                Stok obat Amoxicillin tersisa kurang dari batas minimum.
+                Harap segera dilakukan pengadaan ulang.
+            </p>
+            <div class="time">Hari ini • 07.45 WIB</div>
+        </div>
+    </div>
+
+    <!-- NOTIFIKASI 3 -->
+    <div class="notif-card">
+        <div class="icon">📄</div>
+        <div class="notif-content">
+            <h3>Surat Rujukan Baru</h3>
+            <p>
+                Terdapat surat rujukan baru untuk pasien atas nama Agus
+                menuju RSUD Kota.
+            </p>
+            <div class="time">Kemarin • 16.20 WIB</div>
+        </div>
+    </div>
+
+    <!-- NOTIFIKASI 4 -->
+    <div class="notif-card">
+        <div class="icon">👨‍⚕️</div>
+        <div class="notif-content">
+            <h3>Perubahan Jadwal Dokter</h3>
+            <p>
+                Jadwal praktik Dr. Andi pada Poli Umum berubah menjadi
+                pukul 09.00 – 15.00 WIB.
+            </p>
+            <div class="time">Kemarin • 14.10 WIB</div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

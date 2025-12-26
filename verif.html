@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Verifikasi OTP - SIMSKES DA</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&family=Inter:wght@400&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    background-color:#A8D8FF;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:'Poppins',sans-serif;
+}
+
+.verif-wrapper{
+    width:420px;
+    background:#ffffff;
+    border-radius:16px;
+    padding:30px 25px;
+    text-align:center;
+}
+
+.logo{
+    width:90px;
+    margin-bottom:10px;
+}
+
+.title{
+    font-size:24px;
+    font-weight:600;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    font-size:14px;
+    color:#6B6B6B;
+    margin-bottom:25px;
+    font-family:'Inter',sans-serif;
+}
+
+.otp-box{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:25px;
+}
+
+.otp-box input{
+    width:55px;
+    height:55px;
+    background:#D9D9D9;
+    border:none;
+    border-radius:10px;
+    text-align:center;
+    font-size:20px;
+    outline:none;
+    font-family:'Inter',sans-serif;
+}
+
+.btn{
+    width:100%;
+    background:#A8D8FF;
+    border:none;
+    border-radius:10px;
+    padding:12px;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+.btn:hover{
+    opacity:0.9;
+}
+</style>
+</head>
+
+<body>
+
+<div class="verif-wrapper">
+
+    <!-- Logo -->
+    <img src="img/logo.png" class="logo" alt="Logo">
+
+    <div class="title">Verifikasi Kode</div>
+    <div class="subtitle">
+        Masukkan 5 digit kode verifikasi
+    </div>
+
+    <!-- OTP INPUT -->
+    <div class="otp-box">
+        <input type="text" maxlength="1" oninput="moveNext(this,1)">
+        <input type="text" maxlength="1" oninput="moveNext(this,2)">
+        <input type="text" maxlength="1" oninput="moveNext(this,3)">
+        <input type="text" maxlength="1" oninput="moveNext(this,4)">
+        <input type="text" maxlength="1">
+    </div>
+
+    <!-- BUTTON -->
+    <button class="btn" onclick="verifikasi()">Verifikasi</button>
+
+</div>
+
+<script>
+function moveNext(el, index){
+    if(el.value.length === 1){
+        const next = document.querySelectorAll('.otp-box input')[index];
+        if(next) next.focus();
+    }
+}
+
+function verifikasi(){
+    // OTP bebas (dummy)
+    window.location.href = "dashboard.html";
+}
+</script>
+
+</body>
+</html>
